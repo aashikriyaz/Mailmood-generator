@@ -8,35 +8,77 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
 
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    --primary: 346.8 77.2% 49.8%;
+    --primary-foreground: 355.7 100% 97.3%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
 
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 346.8 77.2% 49.8%;
 
-    --radius: 0.5rem;
+    --radius: 0.75rem;
+
+    /* Mood-based color system */
+    --mood-happy: 45 93% 58%;
+    --mood-happy-bg: 45 100% 95%;
+    --mood-happy-accent: 30 100% 60%;
+    
+    --mood-formal: 210 40% 50%;
+    --mood-formal-bg: 210 40% 98%;
+    --mood-formal-accent: 210 40% 40%;
+    
+    --mood-apologetic: 350 60% 70%;
+    --mood-apologetic-bg: 350 100% 97%;
+    --mood-apologetic-accent: 350 50% 60%;
+    
+    --mood-excited: 280 85% 60%;
+    --mood-excited-bg: 280 100% 97%;
+    --mood-excited-accent: 280 85% 50%;
+    
+    --mood-friendly: 160 60% 50%;
+    --mood-friendly-bg: 160 60% 97%;
+    --mood-friendly-accent: 160 60% 40%;
+    
+    --mood-romantic: 330 80% 65%;
+    --mood-romantic-bg: 330 100% 97%;
+    --mood-romantic-accent: 330 80% 55%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(280 85% 60%));
+    --gradient-happy: linear-gradient(135deg, hsl(var(--mood-happy)), hsl(var(--mood-happy-accent)));
+    --gradient-formal: linear-gradient(135deg, hsl(var(--mood-formal)), hsl(var(--mood-formal-accent)));
+    --gradient-apologetic: linear-gradient(135deg, hsl(var(--mood-apologetic)), hsl(var(--mood-apologetic-accent)));
+    --gradient-excited: linear-gradient(135deg, hsl(var(--mood-excited)), hsl(var(--mood-excited-accent)));
+    --gradient-friendly: linear-gradient(135deg, hsl(var(--mood-friendly)), hsl(var(--mood-friendly-accent)));
+    --gradient-romantic: linear-gradient(135deg, hsl(var(--mood-romantic)), hsl(var(--mood-romantic-accent)));
+
+    /* Shadows */
+    --shadow-mood: 0 10px 40px -10px;
+    --glow-effect: 0 0 20px;
+
+    /* Animations */
+    --transition-mood: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.3s ease-out;
 
     --sidebar-background: 0 0% 98%;
 
